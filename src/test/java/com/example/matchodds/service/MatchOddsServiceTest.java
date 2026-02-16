@@ -26,7 +26,6 @@ import com.example.matchodds.application.dto.MatchOddsRequestDTO;
 import com.example.matchodds.application.dto.MatchOddsResponseDTO;
 import com.example.matchodds.application.dto.MatchRequestDTO;
 import com.example.matchodds.application.service.MatchOddsService;
-import com.example.matchodds.application.service.MatchService;
 import com.example.matchodds.domain.entity.Match;
 import com.example.matchodds.domain.entity.MatchOdds;
 import com.example.matchodds.domain.enums.Sport;
@@ -44,9 +43,6 @@ public class MatchOddsServiceTest {
 
 	@InjectMocks
 	private MatchOddsService matchOddsService;
-	
-	@InjectMocks
-    private MatchService matchService;
 
 	private MatchOdds matchOddsEntity;
 	private Match matchEntity;
